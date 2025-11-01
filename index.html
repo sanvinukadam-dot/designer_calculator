@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Adder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Simple Adder ?</h1>
+
+    <label>
+      Number 1
+      <input id="a" type="number" inputmode="decimal" placeholder="e.g. 3.5" />
+    </label>
+
+    <label>
+      Number 2
+      <input id="b" type="number" inputmode="decimal" placeholder="e.g. 2.25" />
+    </label>
+
+    <div class="controls">
+      <button id="addBtn">Add</button>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+
+    <div id="result" aria-live="polite" class="result">Result: —</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
